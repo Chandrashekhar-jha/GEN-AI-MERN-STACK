@@ -1,0 +1,13 @@
+# Ignore local and nested node modules
+node_modules/
+**/node_modules/
+# Ignore environment files
+.env
+# Ignore VS Code settings
+.vscode/
+# Ignore log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
