@@ -37,6 +37,6 @@ authRouter.get("/logout", logoutUserController);
  * @description Get current logged-in user
  * @access Private
  */
-authRouter.get("/get-me", authMiddleware.authUser, getMeController);
+authRouter.get("/getMe", authMiddleware.authUser, getMeController);
 
 module.exports = authRouter;
