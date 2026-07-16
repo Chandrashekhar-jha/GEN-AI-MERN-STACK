@@ -1,11 +1,12 @@
 import { createBrowserRouter, Navigate } from "react-router-dom";
 import Register from "./features/auth/pages/Register";
 import Login from "./features/auth/pages/Login";
+import Protected from "./features/auth/components/protected";
 
 export const router = createBrowserRouter([
   {
     path: "/",
-    element: <Navigate to="/login" replace />,
+    element: <Protected><h1>Home page</h1></Protected>,
   },
   {
     path: "/login",
@@ -14,9 +15,5 @@ export const router = createBrowserRouter([
   {
     path: "/register",
     element: <Register />,
-  },
-  {
-    path:"/",
-    element:<h1>Home page</h1>
   }
 ]);

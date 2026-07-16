@@ -25,7 +25,7 @@ const Login = () => {
     <main>
       <div className="form-container">
         <h1>Login</h1>
-        <form>
+        <form onSubmit={handleSubmit}>
           <div className="input-group">
             <label htmlFor="email">Email</label>
             <input 
@@ -39,7 +39,7 @@ const Login = () => {
             type="password" id="password" name="password" placeholder="Enter your password" required />
           </div>
 
-          <button className ='button primary-button'>Login</button>
+          <button type="submit" className ='button primary-button'>Login</button>
         </form>
         <p>Don't have an account ? <a href="/register">Register</a> </p>
       </div>
